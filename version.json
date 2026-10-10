@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.0",
-    "url":  "https://github.com/Stevo238/ai-trader-releases/releases/download/v0.7.0/AITrader.exe",
-    "sha256":  "189fe2f55b193ff8381429d9daa1ad21b9eb02b3086f3f17517b6a6cbf281148",
-    "notes":  "Charts and review. Four tabs: Overview (the account against the S\u0026P 500, Nasdaq 100 and Dow for today, the week, the month or three months; how much is invested; where the money sits by holding and by sector), Holdings (each position\u0027s price since it was bought, with its entry, stop and target, and why Claude bought it), Journal (trades, the ideas Claude passed on and how they have moved since, the watchlist), and Claude (every run\u0027s notes and what the runs used)."
+    "version":  "0.7.1",
+    "url":  "https://github.com/Stevo238/ai-trader-releases/releases/download/v0.7.1/AITrader.exe",
+    "sha256":  "9801396e0bc21375ab8475b161a73f9d34f9ed90151dfe1a37436ed1323eb065",
+    "notes":  "Security update (audit 2026-10-10). Saves are refused when another website tries to make them on your behalf. Claude\u0027s runs no longer leave the app\u0027s sign-in key in a file, and can never resume trading. Live money now needs a second switch on the machine as well as the config setting."
 }
