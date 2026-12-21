@@ -1,6 +1,6 @@
 {
-    "version":  "0.7.3",
-    "url":  "https://github.com/Stevo238/ai-trader-releases/releases/download/v0.7.3/AITrader.exe",
-    "sha256":  "396ff1dcac2e6d92988e1c7459eed0f9acab03f590a8220c1e6700abc39202b8",
+    "version":  "0.7.4",
+    "url":  "https://github.com/Stevo238/ai-trader-releases/releases/download/v0.7.4/AITrader.exe",
+    "sha256":  "f38d3a451abf0f5cb7a32d6d16193c9f6cc4502c5e3d6be3aa1e6e46dbb9377b",
     "notes":  "Behind the scenes: updated the part that talks to Claude (security fixes). Nothing else changes."
 }
